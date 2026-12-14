@@ -1189,7 +1189,7 @@ export default function PortfolioNarrator() {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          model: "claude-sonnet-4-5",
+          model: "claude-sonnet-5-5",
           max_tokens: 2048,
           system: buildSystemPrompt("exploring", currentMode),
           messages: requestHistory,
